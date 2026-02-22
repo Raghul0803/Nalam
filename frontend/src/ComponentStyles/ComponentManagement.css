@@ -1,0 +1,144 @@
+
+
+.inputFields{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 100px 1px;
+}
+.inputFields input{
+    border: none;
+    border: 1px solid black;
+    padding: 5px 15px;
+    border-radius: 7px;
+}
+#addBtn{
+    padding: 5px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.custDetails table tr{
+    padding: 12px 24px;
+}
+.custTable {
+    padding: 0px 12px;
+}
+#edit, #delete{
+    justify-items: center;
+}
+
+#addBtn:hover{
+    background-color: #81d784;
+    transform: scale(1.1);
+}
+
+
+
+.lineFilter select option {
+  background-color: #F1F8E9;  /* soft green */
+  color: #2E2E2E;
+  padding: 6px 10px;
+  border: none;
+}
+
+.lineFilter select{
+    border: none;
+}
+
+.lineFilter select option:hover {
+  background-color: #C8E6C9;   /* green hover */
+}
+
+.lineFilter select option:checked {
+  background-color: var(--green-700);   /* selected item */
+  font-weight: bold;
+}
+
+
+/* attendance.css - tiny stylesheet to complement Tailwind utilities */
+
+/* wrapper gives comfortable padding + allows horizontal scroll */
+.attendance-wrapper {
+  max-width: 100%;
+  background: white;
+  padding: 8px;
+}
+
+/* table base */
+.attendance-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: "Quicksand", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #2E2E2E;
+}
+
+/* header cells */
+.attendance-table thead th {
+  position: sticky;
+  top: 0;
+  background: #A5D6A7; /* header bg - soft green */
+  color: #1f4d12;
+  padding: 10px 8px;
+  border-bottom: 1px solid #E0E0E0;
+  z-index: 5;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* first header cell (Name) left-aligned */
+.attendance-table thead th.first-col {
+  text-align: left;
+  padding-left: 16px;
+}
+
+/* first column sticky */
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: white; /* keep white to overlay rows when scrolled */
+  z-index: 6; /* above normal cells but behind header (header z-index=5, adjust if needed) */
+  border-right: 1px solid #EDEDED;
+}
+
+/* tweak for header first cell to sit above (so corner isn't overlapped) */
+.attendance-table thead th.first-col.sticky-col {
+  z-index: 10;
+  background: #A5D6A7;
+}
+
+/* body cells */
+.attendance-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid #F0F0F0;
+  min-width: 48px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* day columns centered and narrower */
+.attendance-table .day-col { min-width: 38px; padding: 6px 4px; font-size: 12px; }
+.attendance-table .day-cell { min-width: 48px; max-width: 68px; text-align: center; font-size: 13px; }
+
+/* summary columns - right align */
+.attendance-table .summary-col { min-width: 110px; padding: 8px 12px; text-align: right; white-space: nowrap; }
+
+/* zebra rows subtle */
+.attendance-table tbody tr:nth-child(even) { background: #FCFCFB; }
+
+/* hover row highlight */
+.attendance-table tbody tr:hover { background: #F7FFF6; }
+
+/* responsive small-screen tweaks */
+@media (max-width: 720px) {
+  .attendance-table thead th { font-size: 11px; padding: 6px; }
+  .attendance-table td { padding: 6px 4px; font-size: 12px; }
+  .attendance-table .summary-col { min-width: 90px; }
+  .attendance-wrapper { padding: 6px; }
+}
+
+/* Optional: make header text heavier */
+.attendance-table thead th { font-weight: 600; letter-spacing: 0.02em; }
+
+/* ensure sticky first column background matches rows when scrolled */
+.sticky-col, .attendance-table thead th.first-col { background-clip: padding-box; }

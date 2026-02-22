@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "./ComponentStyles/ComponentManagement.css";
+@import "./ComponentStyles/SideBar.css";
+@import "./ComponentStyles/Home.css";
+
+:root {
+/*Greens (Primary Brand Colors)*/
+
+--green-100: #E8F5E9;
+--green-200: #C8E6C9;
+--green-300: #A5D6A7;
+--green-400: #81C784;
+--green-500: #4CAF50;   /* your main green */
+--green-600: #43A047;
+--green-700: #388E3C;   /* your dark green */
+--green-800: #2E7D32;
+--green-900: #1B5E20;
+
+/*Milk & Neutral Shades (Clean + Soft)*/
+--milk-50:  #FCFEFD;
+--milk-100: #F9FAF8;
+--milk-200: #F1F3F0;
+--milk-300: #E9EBE7;
+--milk-400: #DCE0DA;
+
+--gray-50:  #FAFAFA;
+--gray-100: #F5F5F5;
+--gray-200: #EEEEEE;
+--gray-300: #E0E0E0;  /* your border */
+--gray-400: #BDBDBD;
+--gray-500: #9E9E9E;  /* muted text */
+--gray-600: #757575;
+--gray-700: #616161;  /* secondary text */
+--gray-800: #424242;
+--gray-900: #212121;
+
+/*Blue (Info / Links / Active States)*/
+--blue-100: #E3F2FD;
+--blue-300: #64B5F6;
+--blue-500: #2196F3;
+--blue-700: #1976D2;
+--blue-900: #0D47A1;
+
+/*Orange (Warnings + Highlights)*/
+--orange-100: #FFE0B2;
+--orange-300: #FFB74D;
+--orange-500: #FB8C00; /* your warning */
+--orange-700: #F57C00;
+
+/*Red (Delete, Errors, Alerts)*/
+--red-100: #FFCDD2;
+--red-300: #E57373;
+--red-500: #E53935; /* your error */
+--red-700: #C62828;
+
+/*Teal (Good for charts + analytics)*/
+--teal-100: #B2EBF2;
+--teal-300: #4DD0E1;
+--teal-500: #26C6DA;
+--teal-700: #0097A7;
+
+/*Gold (Highlight totals / revenue)*/
+--gold-100: #FFF9C4;
+--gold-300: #FFF176;
+--gold-500: #FBC02D;
+
+}
+
+
+body{
+    font-family: "Poppins",sans-serif;
+}

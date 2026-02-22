@@ -1,0 +1,21 @@
+.navBar{
+    width: 20%;
+}
+
+@keyframes slide{
+    from{
+        justify-content:start;
+    }
+    to{
+        justify-content:end;
+    }
+}
+
+.closeBtn:active{
+    animation-name: slide;
+}
+
+.sideBarBtn:hover {
+    background-color: #4CAF50;
+    color: #E8F5E9;
+}

@@ -1,0 +1,25 @@
+.card {
+  border-radius: 18px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  box-shadow: #42a70f3d 0px 3px 8px;
+}
+
+.card-icon {
+  position: absolute;
+  top: 18px;
+  font-size: 30px;
+  opacity: 0.7;
+}
+
+.card:hover {
+    background-color: var(--green-500);
+    color: var(--color-green-100);
+  box-shadow: 0 12px 25px rgba(154, 207, 152, 0.15);
+}
